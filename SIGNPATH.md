@@ -94,7 +94,7 @@ GitHub Actions
 
 **First Name / Last Name / Email**
 
-需要维护者本人填写。邮箱可使用 `396673164@qq.com`（与帮助页一致）。
+需要维护者本人填写。邮箱请在申请时填写，不要写入应用界面或帖子。
 
 **Primary Discovery Channel**
 

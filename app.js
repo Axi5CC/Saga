@@ -1773,15 +1773,6 @@ for (const modal of $$('.modal')) {
   })
 }
 
-$('#help-copy-mail').addEventListener('click', async () => {
-  try {
-    await window.saga.copyText('396673164@qq.com')
-    toast('邮箱已复制')
-  } catch (err) {
-    toast('复制失败，请手动选择邮箱')
-  }
-})
-
 /* ---------- 检查更新 ---------- */
 
 const updateBtn = $('#help-update-btn')

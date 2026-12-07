@@ -990,12 +990,12 @@ let updateAbort = null
 
 function updateErrorText (err) {
   const text = err && err.message ? err.message : String(err)
-  if (/GitHub 返回 403/.test(text)) return 'GitHub 请求过于频繁，请稍后再试'
+  if (/GitHub 返回 403/.test(text)) return '更新服务器请求过于频繁，请稍后再试'
   if (/GitHub 返回 404/.test(text)) return '没有找到发布版本'
-  if (/下载超时/.test(text)) return '下载超时，请检查网络或打开代理后重试'
-  if (/连接 GitHub 超时|超时/.test(text)) return '连接 GitHub 超时，请打开代理后重试'
+  if (/下载超时/.test(text)) return '下载超时，请检查网络后重试'
+  if (/连接 GitHub 超时|超时/.test(text)) return '连接更新服务器超时，请检查网络后重试'
   if (/ENOTFOUND|EAI_AGAIN|ECONNREFUSED|ETIMEDOUT|ERR_TIMED_OUT|ERR_CONNECTION|net::/i.test(text)) {
-    return '无法连接 GitHub，请检查网络或打开代理后重试'
+    return '无法连接更新服务器，请检查网络后重试'
   }
   return text
 }
